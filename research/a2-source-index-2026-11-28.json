@@ -1,0 +1,1341 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-11-28",
+  "date_timezone": "Asia/Shanghai",
+  "report": "research/a2-study-research-2026-11-28.md",
+  "scope": "Adult ordinary CEFR A2 / PLIDA A2 / CILS A2 Standard / CELI 1. Official public materials plus two learning studies; no claim of exhaustive historical-paper or scientific-literature coverage.",
+  "limits": [
+    "Public samples are dated 2017/2018 or identified official examples; they are not confidential or guaranteed future exam papers.",
+    "Audio archive contents and official transcripts were checked; recordings were not listened through and audio quality has not been audited.",
+    "The L2 spacing meta-analysis was read in publisher-supplied abstract only; the publisher full-text endpoint returned 403.",
+    "No Shanghai sitting, seat availability, registration cutoff or fee was verified; no exam centre was contacted.",
+    "Current app audit was read-only. No HTML, deployment, Git commit or remote publication was performed.",
+    "Source payloads are in ignored .tmp storage; this index preserves provenance but does not redistribute official exam materials."
+  ],
+  "sources": [
+    {
+      "reference": "F1",
+      "report_url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "material_version": "2020 Companion volume",
+      "reading_scope": "A2 descriptors on PDF pages 48, 54, 62, 66-67, 72, 131-132, 135; not every page of the 278-page volume.",
+      "download_record_id": "cefr-companion",
+      "retrieval": {
+        "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+        "final_url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 1784779,
+        "sha256": "bfbd8c74090419ac4b9b352d6ba26e180713b31f45265d7d775b7c36dd7ad1b1",
+        "pages": 278,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cefr-companion.pdf",
+          "bytes": 1784779,
+          "sha256": "bfbd8c74090419ac4b9b352d6ba26e180713b31f45265d7d775b7c36dd7ad1b1"
+        },
+        {
+          "path": ".tmp/a2-research/cefr-companion.txt",
+          "bytes": 828830,
+          "sha256": "c8c20eaa37f3d05144a672254e37e3d390c8ad6b52ba2615fe1e964441bf86e2"
+        }
+      ],
+      "pdf_pages": 278
+    },
+    {
+      "reference": "C1",
+      "report_url": "https://cils.unistrasi.it/public/articoli/52/Linee_guida_cils_pdf.pdf",
+      "material_version": "2009 Linee guida, still linked by current preparation page",
+      "reading_scope": "PDF pages 18, 26-28, 44, 49: thresholds, A2 competence, test formats and preparation. Historical administrative rules are not presented as current.",
+      "download_record_id": "cils-guide",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/52/Linee_guida_cils_pdf.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/52/Linee_guida_cils_pdf.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 618086,
+        "sha256": "40a4446a50acbc8d93f53f1c0bd6bdde2d26e06ee2b755e49541f7a9141e0224",
+        "pages": 64,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-guide.pdf",
+          "bytes": 618086,
+          "sha256": "40a4446a50acbc8d93f53f1c0bd6bdde2d26e06ee2b755e49541f7a9141e0224"
+        },
+        {
+          "path": ".tmp/a2-research/cils-guide.txt",
+          "bytes": 170502,
+          "sha256": "6a7842b9edd69e2bc3610d06ed61cee085fe2977d493b73235afe79421c9d12a"
+        }
+      ],
+      "pdf_pages": 64
+    },
+    {
+      "reference": "C2",
+      "report_url": "https://cils.unistrasi.it/1/89/196/Prove_Liv._A2_standard.htm",
+      "material_version": "Current public A2 Standard sample landing page; accessed 2026-11-28",
+      "reading_scope": "Links and sample date: June 2017; ordinary adult version distinguished from integration and younger-candidate modules.",
+      "download_record_id": "cils-a2",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/1/89/196/Prove_Liv._A2_standard.htm",
+        "final_url": "https://cils.unistrasi.it/1/89/196/Prove_Liv._A2_standard.htm",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 51658,
+        "sha256": "e2ee0c2de469680622e880a9056e931afe0b7902cee730b00322ab2c06bcf17f",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-a2.html",
+          "bytes": 52918,
+          "sha256": "9155c52cf527266000ca169868541bf52bb3d9d4dac06fadf24720a2c2f827fc"
+        },
+        {
+          "path": ".tmp/a2-research/cils-a2.txt",
+          "bytes": 837,
+          "sha256": "6c53d1097a07e6176178227f09b7f9b61955c0a2090ebe39d7b89ddfceb9fc90"
+        }
+      ]
+    },
+    {
+      "reference": "C3",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/Trascrizioni%20A2.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "All four PDF pages: instructions, timing and spoken transcripts. Audio not independently audited.",
+      "download_record_id": "cils-transcript",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/Trascrizioni A2.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/Trascrizioni%20A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 87934,
+        "sha256": "f4a9b5d901824a0e11cab1593c5eae6ee1067ccbab5a19021db2864be16fc3fa",
+        "pages": 4,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-transcript.pdf",
+          "bytes": 87934,
+          "sha256": "f4a9b5d901824a0e11cab1593c5eae6ee1067ccbab5a19021db2864be16fc3fa"
+        },
+        {
+          "path": ".tmp/a2-research/cils-transcript.txt",
+          "bytes": 3757,
+          "sha256": "bb2405c95a4600b103e158e18a1f489c616f0ccf6f310cce5df3e5cd08e84d5e"
+        }
+      ],
+      "pdf_pages": 4
+    },
+    {
+      "reference": "C4",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/Quaderno%20A2.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "All 16 PDF pages: listening, reading and communication structures; verb task visually checked on PDF page 13.",
+      "download_record_id": "cils-paper",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/Quaderno A2.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/Quaderno%20A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 142923,
+        "sha256": "e529a8cec3c138f6374df927f81eaef1d5b1d94c1b8c3c0effa908305532f323",
+        "pages": 16,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-paper.pdf",
+          "bytes": 142923,
+          "sha256": "e529a8cec3c138f6374df927f81eaef1d5b1d94c1b8c3c0effa908305532f323"
+        },
+        {
+          "path": ".tmp/a2-research/cils-paper.txt",
+          "bytes": 11661,
+          "sha256": "4f8f1fee6df51af7401a8fec2e47f8ca229d10178700193b80803a30b0f32040"
+        }
+      ],
+      "pdf_pages": 16
+    },
+    {
+      "reference": "C5",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/Produzione%20orale%20A2.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "Both PDF pages: conversation prompts, individual production and duration.",
+      "download_record_id": "cils-oral",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/Produzione orale A2.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/Produzione%20orale%20A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 252001,
+        "sha256": "a141bea0cfff203d1dc5616ad6f65677797997d6d3b4f9d31ea55f50b24888bd",
+        "pages": 2,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-oral.pdf",
+          "bytes": 252001,
+          "sha256": "a141bea0cfff203d1dc5616ad6f65677797997d6d3b4f9d31ea55f50b24888bd"
+        },
+        {
+          "path": ".tmp/a2-research/cils-oral.txt",
+          "bytes": 2355,
+          "sha256": "5c82cb445019fd09a34cc90035d509df9e34a551375274498d0dc44526926e33"
+        }
+      ],
+      "pdf_pages": 2
+    },
+    {
+      "reference": "C6",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/Chiavi%20A2.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "Both PDF pages: answers, scores and accepted verb variants.",
+      "download_record_id": "cils-keys",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/Chiavi A2.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/Chiavi%20A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 101378,
+        "sha256": "862fb17438eb993e1c45c0b9faea736893ff3191ffd643995d3e84aa38aea543",
+        "pages": 2,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-keys.pdf",
+          "bytes": 101378,
+          "sha256": "862fb17438eb993e1c45c0b9faea736893ff3191ffd643995d3e84aa38aea543"
+        },
+        {
+          "path": ".tmp/a2-research/cils-keys.txt",
+          "bytes": 956,
+          "sha256": "b69f9cc3976da1f68f36dafd9289eeda15fad8925cec355265c7586d4a4f7f1b"
+        }
+      ],
+      "pdf_pages": 2
+    },
+    {
+      "reference": "C7",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/criteri%20valutazione%20A2.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "Both PDF pages: item scoring and productive-skill criteria.",
+      "download_record_id": "cils-rubric",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/criteri valutazione A2.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/criteri%20valutazione%20A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 14393,
+        "sha256": "3ea0ca7a4f9d60a7abe806dd800d45d51873dd2793e5b9076caae144fe8bd610",
+        "pages": 2,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-rubric.pdf",
+          "bytes": 14393,
+          "sha256": "3ea0ca7a4f9d60a7abe806dd800d45d51873dd2793e5b9076caae144fe8bd610"
+        },
+        {
+          "path": ".tmp/a2-research/cils-rubric.txt",
+          "bytes": 3777,
+          "sha256": "64a2e01caa4267b8fe106a11edbc8e13d5e714fa867429d9de2f7f03e71c21cb"
+        }
+      ],
+      "pdf_pages": 2
+    },
+    {
+      "reference": "C8",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/A2_PS1.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "One-page writing prompt and word range, 40-60 words.",
+      "download_record_id": "cils-writing1",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/A2_PS1.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/A2_PS1.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 67436,
+        "sha256": "166aab6c0e012bffe875099e7bc5c9f5e52854935d0199d36d5ee4d4cefa53c3",
+        "pages": 1,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-writing1.pdf",
+          "bytes": 67436,
+          "sha256": "166aab6c0e012bffe875099e7bc5c9f5e52854935d0199d36d5ee4d4cefa53c3"
+        },
+        {
+          "path": ".tmp/a2-research/cils-writing1.txt",
+          "bytes": 574,
+          "sha256": "d36c92464a1807be6927b5b1b504415d7664dcda162a787f288d84a5872dac0c"
+        }
+      ],
+      "pdf_pages": 1
+    },
+    {
+      "reference": "C9",
+      "report_url": "https://cils.unistrasi.it/public/articoli/196/A2_PS2.pdf",
+      "material_version": "June 2017 A2 Standard",
+      "reading_scope": "One-page writing prompt and word range, 25-40 words.",
+      "download_record_id": "cils-writing2",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/public/articoli/196/A2_PS2.pdf",
+        "final_url": "https://cils.unistrasi.it/public/articoli/196/A2_PS2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 35421,
+        "sha256": "085993f08dac262d27c0958d1ed9989e968502b90502fa5112d7de0d0b66a337",
+        "pages": 1,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-writing2.pdf",
+          "bytes": 35421,
+          "sha256": "085993f08dac262d27c0958d1ed9989e968502b90502fa5112d7de0d0b66a337"
+        },
+        {
+          "path": ".tmp/a2-research/cils-writing2.txt",
+          "bytes": 696,
+          "sha256": "68f8a1d369306e25b0b97e18fd694094dc666dc43ca35f7766496f0dc24e15da"
+        }
+      ],
+      "pdf_pages": 1
+    },
+    {
+      "reference": "C10",
+      "report_url": "https://cils.unistrasi.it/1/100/52/Come_prepararsi_agli_esami_CILS.htm",
+      "material_version": "Current preparation page; accessed 2026-11-28",
+      "reading_scope": "Official links to guide, criteria and preparation resources.",
+      "download_record_id": "cils-prepare",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/1/100/52/Come_prepararsi_agli_esami_CILS.htm",
+        "final_url": "https://cils.unistrasi.it/1/100/52/Come_prepararsi_agli_esami_CILS.htm",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 81096,
+        "sha256": "e79a94aacc5fd4bf05b399ce15b3f8681addfa2805a2518513b459d075c6cb7a",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-prepare.html",
+          "bytes": 82332,
+          "sha256": "3d6979572aab41bebf03b23a36db707594da754cd9eb3f768d17a3116c218af2"
+        },
+        {
+          "path": ".tmp/a2-research/cils-prepare.txt",
+          "bytes": 2473,
+          "sha256": "560cc475992d55c2dbdbd430790543565bf9ad6975721b7ef8f8643132ed35a7"
+        }
+      ]
+    },
+    {
+      "reference": "C11",
+      "report_url": "https://cils.unistrasi.it/1/117/83/La_valutazione.htm",
+      "material_version": "Current assessment page; accessed 2026-11-28",
+      "reading_scope": "Assessment, points and partial-result retention. Current website overrides conflicting 2009 administrative claims.",
+      "download_record_id": "cils-assessment",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/1/117/83/La_valutazione.htm",
+        "final_url": "https://cils.unistrasi.it/1/117/83/La_valutazione.htm",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 48350,
+        "sha256": "f883c3f7e2ad6955988b4fb7682a360ce3aac654af1f5dd8898f0bef52d468af",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-assessment.html",
+          "bytes": 49587,
+          "sha256": "1fd1e6b832aec3d3a65a3b4be307a3b6879736c9f43c6cc62d7b916b20a40971"
+        },
+        {
+          "path": ".tmp/a2-research/cils-assessment.txt",
+          "bytes": 2386,
+          "sha256": "38925d2177b3abc0da7ad23727521a57e8fe679870a463d4508e6bec1734d016"
+        }
+      ]
+    },
+    {
+      "reference": "C12",
+      "report_url": "https://cils.unistrasi.it/1/79/72/Livello_CILS_A2.htm",
+      "material_version": "Current A2 profile page; accessed 2026-11-28",
+      "reading_scope": "Ordinary adult, integration, children and adolescent modules.",
+      "download_record_id": "cils-a2-profile",
+      "retrieval": {
+        "url": "https://cils.unistrasi.it/1/79/72/Livello_CILS_A2.htm",
+        "final_url": "https://cils.unistrasi.it/1/79/72/Livello_CILS_A2.htm",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 51877,
+        "sha256": "fcec604a10355c42db9826de2c2a81f6a68c8c0abc77bcdf05db76c6ef5b7e7c",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/cils-a2-profile.html",
+          "bytes": 53125,
+          "sha256": "ef1479c307a9fdb40ecb4f502bc36848c3bb3f6a8eea25194b56d8eb5444834b"
+        },
+        {
+          "path": ".tmp/a2-research/cils-a2-profile.txt",
+          "bytes": 2434,
+          "sha256": "aa0c4d92276a907547a2ebce821091040c3d2a51ed0143783001a97bd49de7f4"
+        }
+      ]
+    },
+    {
+      "reference": "P1",
+      "report_url": "https://cms.plida.dante.global/wp-content/uploads/2026/10/Quaderno-delle-specifiche-PLIDA-A2.pdf",
+      "material_version": "March 2021, second edition; current link stored in 2026/10 directory",
+      "reading_scope": "77-page file: focused reading of PDF pages 5-10, 12-21, 23-37 plus sample tasks, transcripts and keys; not a claim of reading every page.",
+      "download_record_id": "plida-spec",
+      "retrieval": {
+        "url": "https://cms.plida.dante.global/wp-content/uploads/2026/10/Quaderno-delle-specifiche-PLIDA-A2.pdf",
+        "final_url": "https://cms.plida.dante.global/wp-content/uploads/2026/10/Quaderno-delle-specifiche-PLIDA-A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 5383111,
+        "sha256": "a7619f77b4111cc2fa1c6ca038b9920d6de01e6681ad6bff9d0d322ac1243c98",
+        "pages": 77,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/plida-spec.pdf",
+          "bytes": 5383111,
+          "sha256": "a7619f77b4111cc2fa1c6ca038b9920d6de01e6681ad6bff9d0d322ac1243c98"
+        },
+        {
+          "path": ".tmp/a2-research/plida-spec.txt",
+          "bytes": 94328,
+          "sha256": "fdee2175765a0170ffa84d9dc949d1adccfa8be3d04c0e7205f385580dbd9ff1"
+        }
+      ],
+      "pdf_pages": 77
+    },
+    {
+      "reference": "P2",
+      "report_url": "https://cms.plida.dante.global/wp-content/uploads/2022/10/PLIDA-A2_prova-esempio.zip",
+      "material_version": "Official ordinary A2 example; archive URL uploaded in 2022/10",
+      "reading_scope": "All three PDF booklets: listening/reading 25 pages, speaking 7, writing 8. Includes transcripts and keys; representative picture tasks visually checked. MP3 present in archive, not listened through.",
+      "download_record_id": "plida-sample",
+      "retrieval": {
+        "url": "https://cms.plida.dante.global/wp-content/uploads/2022/10/PLIDA-A2_prova-esempio.zip",
+        "final_url": "https://cms.plida.dante.global/wp-content/uploads/2022/10/PLIDA-A2_prova-esempio.zip",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/zip",
+        "bytes": 42954402,
+        "sha256": "ebb12553f5d2e93abb1e9add113473414465f935a876596a10bf3fb223d7c4c7",
+        "members": [
+          {
+            "name": "PLIDA-A2_prova-esempio/",
+            "bytes": 0
+          },
+          {
+            "name": "PLIDA-A2_prova-esempio/PLIDA A2 - prova esempio - ascleg.pdf",
+            "bytes": 3725638
+          },
+          {
+            "name": "PLIDA-A2_prova-esempio/PLIDA A2 - prova esempio - parlare.pdf",
+            "bytes": 1776415
+          },
+          {
+            "name": "PLIDA-A2_prova-esempio/PLIDA A2 - prova esempio - scrivere.pdf",
+            "bytes": 1183802
+          },
+          {
+            "name": "PLIDA-A2_prova-esempio/PLIDA A2 - prova esempio - audio.mp3",
+            "bytes": 37208228
+          }
+        ],
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/plida-sample.zip",
+          "bytes": 42954402,
+          "sha256": "ebb12553f5d2e93abb1e9add113473414465f935a876596a10bf3fb223d7c4c7"
+        },
+        {
+          "path": ".tmp/a2-research/plida-sample.txt",
+          "bytes": 34995,
+          "sha256": "1ad738f2f5798ed61f6cd350aa8122dfe5c3a0438fd2b942a97034deb990f611"
+        },
+        {
+          "path": ".tmp/a2-research/plida-sample-pdf-1.pdf",
+          "bytes": 3725638,
+          "sha256": "a52fcc15f58aa3f9683a47412d87e33222465886a829f3ab45dc12abab83947f"
+        },
+        {
+          "path": ".tmp/a2-research/plida-sample-pdf-2.pdf",
+          "bytes": 1776415,
+          "sha256": "ba999a908fbc6615c7d5b95e1a9a2ab9db68298259ed32564e9c805ac6d2bb2d"
+        },
+        {
+          "path": ".tmp/a2-research/plida-sample-pdf-3.pdf",
+          "bytes": 1183802,
+          "sha256": "6341b993c7ca9b73a733608cea47ca1c8a79aa3543d2110d329d50fc58c771fb"
+        }
+      ]
+    },
+    {
+      "reference": "P3",
+      "report_url": "https://cms.plida.dante.global/wp-content/uploads/2022/10/Prova-Scrivere-commentata_PLIDA-A2.pdf",
+      "material_version": "Official A2 annotated writing example; URL uploaded in 2022/10",
+      "reading_scope": "Focused reading of actual PDF pages 8-16. File has 23 pages despite some internal labels referring to 24.",
+      "download_record_id": "plida-commented",
+      "retrieval": {
+        "url": "https://cms.plida.dante.global/wp-content/uploads/2022/10/Prova-Scrivere-commentata_PLIDA-A2.pdf",
+        "final_url": "https://cms.plida.dante.global/wp-content/uploads/2022/10/Prova-Scrivere-commentata_PLIDA-A2.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 1797850,
+        "sha256": "4a7a634376ec2039738c6dd5ff9589ccb41d01283b2b248b4517bfa6a2316861",
+        "pages": 23,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/plida-commented.pdf",
+          "bytes": 1797850,
+          "sha256": "4a7a634376ec2039738c6dd5ff9589ccb41d01283b2b248b4517bfa6a2316861"
+        },
+        {
+          "path": ".tmp/a2-research/plida-commented.txt",
+          "bytes": 31162,
+          "sha256": "315ce5d5fdf5b1d016f97dff63deaead315ab0511ceff16852a5bcc5e120e6f1"
+        }
+      ],
+      "pdf_pages": 23
+    },
+    {
+      "reference": "P4",
+      "report_url": "https://cms.plida.dante.global/wp-content/uploads/2022/11/PLIDA-A2-Criteri-valutazione-prove-Parlare.pdf",
+      "material_version": "Official A2 oral assessment scale; URL uploaded in 2022/11",
+      "reading_scope": "One-page scale including interaction, pronunciation and clarification requests.",
+      "download_record_id": "plida-oral-rubric",
+      "retrieval": {
+        "url": "https://cms.plida.dante.global/wp-content/uploads/2022/11/PLIDA-A2-Criteri-valutazione-prove-Parlare.pdf",
+        "final_url": "https://cms.plida.dante.global/wp-content/uploads/2022/11/PLIDA-A2-Criteri-valutazione-prove-Parlare.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 422961,
+        "sha256": "051707da06316420fb11643b6f7f3eb4bdc76834686dba4ca9fa368f9f60ed00",
+        "pages": 1,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/plida-oral-rubric.pdf",
+          "bytes": 422961,
+          "sha256": "051707da06316420fb11643b6f7f3eb4bdc76834686dba4ca9fa368f9f60ed00"
+        },
+        {
+          "path": ".tmp/a2-research/plida-oral-rubric.txt",
+          "bytes": 5219,
+          "sha256": "7768f845efdfdf6b9453c083e8c49fe31c5cf2ad082e9e2d3926c94794caf20c"
+        }
+      ],
+      "pdf_pages": 1
+    },
+    {
+      "reference": "P5",
+      "report_url": "https://cms.plida.dante.global/wp-content/uploads/2022/11/PLIDA-A2-Criteri-valutazione-prove-Scrivere.pdf",
+      "material_version": "Official A2 writing assessment scale; URL uploaded in 2022/11",
+      "reading_scope": "Both pages, including validity and word-count conditions.",
+      "download_record_id": "plida-writing-rubric",
+      "retrieval": {
+        "url": "https://cms.plida.dante.global/wp-content/uploads/2022/11/PLIDA-A2-Criteri-valutazione-prove-Scrivere.pdf",
+        "final_url": "https://cms.plida.dante.global/wp-content/uploads/2022/11/PLIDA-A2-Criteri-valutazione-prove-Scrivere.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 425020,
+        "sha256": "e512b51518d04bbfecf6549aa25450ca377816af9b01a3d44deef3505252bca0",
+        "pages": 2,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/plida-writing-rubric.pdf",
+          "bytes": 425020,
+          "sha256": "e512b51518d04bbfecf6549aa25450ca377816af9b01a3d44deef3505252bca0"
+        },
+        {
+          "path": ".tmp/a2-research/plida-writing-rubric.txt",
+          "bytes": 4848,
+          "sha256": "1c15bd31fc8035c7004b24f4cb00b44d345dca133d4fbd979afa2cb90a2de0f2"
+        }
+      ],
+      "pdf_pages": 2
+    },
+    {
+      "reference": "P6",
+      "report_url": "https://plida.dante.global/it/preparati-allesame/",
+      "material_version": "Current preparation page; accessed 2026-11-28",
+      "reading_scope": "Public landing page and its publicly linked CMS data used to discover exact A2 file URLs.",
+      "download_record_id": "plida-prepare",
+      "retrieval": {
+        "url": "https://plida.dante.global/it/preparati-allesame/",
+        "final_url": "https://plida.dante.global/it/preparati-allesame/",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 311408,
+        "sha256": "cf64c17142732ec9da1736e9f0d041b81c6dd86bba552b8cb02bd2f145456d17",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/plida-prepare.html",
+          "bytes": 312182,
+          "sha256": "ffcdb76abb284de6ab77980b72245c491b25b4fdf4ad5138b2efea940c1ed659"
+        },
+        {
+          "path": ".tmp/a2-research/plida-prepare.txt",
+          "bytes": 2249,
+          "sha256": "c5a22bfbe51e93a7a6cd5c80cac033137aaecb8f51dd376acf06097d14da63fa"
+        }
+      ],
+      "discovery_evidence": {
+        "id": "plida-data",
+        "url": "https://cms.plida.dante.global/it/preparati-allesame/",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "final_url": "https://cms.plida.dante.global/it/preparati-allesame/",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 27578,
+        "sha256": "978fcf9b41a65d7c615aaa6c896a9feddad4f87c202c6ebf1b5bae1b86b3e0f5",
+        "title": "",
+        "text_chars": 26936
+      }
+    },
+    {
+      "reference": "E0",
+      "report_url": "https://cvcl.unistrapg.it/pagine/esami-celi-generici#celi-1-a2-005",
+      "material_version": "Current generic exam page; accessed 2026-11-28",
+      "reading_scope": "CELI 1 A2 section and linked official competence, structure, scoring, conversion and sample files.",
+      "download_record_id": "celi-generic",
+      "retrieval": {
+        "url": "https://cvcl.unistrapg.it/pagine/esami-celi-generici",
+        "final_url": "https://cvcl.unistrapg.it/pagine/esami-celi-generici",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 146988,
+        "sha256": "3c1c96731e2e867f0a85f8c8979de53eaa7fbdf4cfa177a5679110b5f33b983b",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-generic.html",
+          "bytes": 148482,
+          "sha256": "0ed0e17e3cb7354bd532b1a8762da66c7c67a028006bff0e3b4e1faf4e39a5d5"
+        },
+        {
+          "path": ".tmp/a2-research/celi-generic.txt",
+          "bytes": 7031,
+          "sha256": "b93f58b44e1fdd0959a7e283243df71cbf9fc4da9ee117343c996155c29bc3da"
+        }
+      ]
+    },
+    {
+      "reference": "E1",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-descrizione-prova.pdf",
+      "material_version": "Official currently linked CELI 1 structure; no edition date asserted",
+      "reading_scope": "Both pages: task groups, item counts, timing and oral preparation.",
+      "download_record_id": "celi-structure",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-descrizione-prova.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 309621,
+        "sha256": "0cb40ef580689bc5d51e7fa538f4fc5fdb3545a7c5bab343e06fee022e73b444",
+        "pages": 2,
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-structure.pdf",
+          "bytes": 309621,
+          "sha256": "0cb40ef580689bc5d51e7fa538f4fc5fdb3545a7c5bab343e06fee022e73b444"
+        },
+        {
+          "path": ".tmp/a2-research/celi-structure.txt",
+          "bytes": 2368,
+          "sha256": "3f539e2783a929edbd63ce72c69e817d0b08a238f663071d18470258312d8b27"
+        }
+      ],
+      "pdf_pages": 2
+    },
+    {
+      "reference": "E2",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-valutazione.pdf",
+      "material_version": "Official currently linked CELI 1 assessment; no edition date asserted",
+      "reading_scope": "All three pages: raw/scaled scores and separate written/oral pass thresholds. Administrative arrangements are not guaranteed for a future sitting.",
+      "download_record_id": "celi-scores",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-valutazione.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 204330,
+        "sha256": "64d55c1d8111ff1801e2d4ab2f85cb37bc9f4d663c1d7630e40bdfff8cf25917",
+        "pages": 3,
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-scores.pdf",
+          "bytes": 204330,
+          "sha256": "64d55c1d8111ff1801e2d4ab2f85cb37bc9f4d663c1d7630e40bdfff8cf25917"
+        },
+        {
+          "path": ".tmp/a2-research/celi-scores.txt",
+          "bytes": 4506,
+          "sha256": "07116ee343a956a811381e798f4b4b5abecb97100dab16fe2a0e5f7f4d2a4264"
+        }
+      ],
+      "pdf_pages": 3
+    },
+    {
+      "reference": "E3",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-competenze-richieste.pdf",
+      "material_version": "Official currently linked CELI 1 competencies; no edition date asserted",
+      "reading_scope": "Both pages: content, language structures and productive/interactive competence.",
+      "download_record_id": "celi-competence",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-competenze-richieste.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 579459,
+        "sha256": "90860188a366c58edaa0e9e5bd4d2f9045fe24efdb9e84a91e584a1dc4443661",
+        "pages": 2,
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-competence.pdf",
+          "bytes": 579459,
+          "sha256": "90860188a366c58edaa0e9e5bd4d2f9045fe24efdb9e84a91e584a1dc4443661"
+        },
+        {
+          "path": ".tmp/a2-research/celi-competence.txt",
+          "bytes": 4153,
+          "sha256": "0b5afbf94191215dfdade6e4f6db4f228dadf687f7d26cbbb8643fbe36ea8c68"
+        }
+      ],
+      "pdf_pages": 2
+    },
+    {
+      "reference": "E4",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-prove-esame.zip",
+      "material_version": "Autumn / November 2017 CELI 1",
+      "reading_scope": "All extracted PDFs: keys, reading/writing, listening booklet and oral material; representative picture and story tasks visually checked. MP3 present in archive, not listened through.",
+      "download_record_id": "celi-sample1",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-prove-esame.zip",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 34465384,
+        "sha256": "8b942d228667bedecde42f48394eaacd638ca498b9f6f1baa873d20a769954b7",
+        "members": [
+          {
+            "name": "CELI 1/",
+            "bytes": 0
+          },
+          {
+            "name": "CELI 1/chiavi CELI 1 novembre 2017.pdf",
+            "bytes": 202079
+          },
+          {
+            "name": "CELI 1/Prova A + B (Comprensione Lettura + Produzione Scritta).pdf",
+            "bytes": 2824220
+          },
+          {
+            "name": "CELI 1/Prova C (Comprensione Ascolto).pdf",
+            "bytes": 1935830
+          },
+          {
+            "name": "CELI 1/Prova C - file audio.mp3",
+            "bytes": 30540800
+          },
+          {
+            "name": "CELI 1/Prova orale - Materiali.pdf",
+            "bytes": 665717
+          }
+        ],
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-sample1.zip",
+          "bytes": 34465384,
+          "sha256": "8b942d228667bedecde42f48394eaacd638ca498b9f6f1baa873d20a769954b7"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample1.txt",
+          "bytes": 13286,
+          "sha256": "af4c08c3b087e40a4117742cfef81e05e21b40d4997f874cbaf6f22e2d7afbfb"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample1-pdf-1.pdf",
+          "bytes": 202079,
+          "sha256": "f701af9db6fcf9148a3ecf39459360f9b00bb0621f354007200950a4017a7fe8"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample1-pdf-2.pdf",
+          "bytes": 2824220,
+          "sha256": "9ddc8e36b10add56185e8af40283a7cd96f2f1233846d4b0a928e3b2724e645e"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample1-pdf-3.pdf",
+          "bytes": 1935830,
+          "sha256": "9371e72c080d740abe5436b7a4b83ec32cb1c35a85d3a68395aba706289809d2"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample1-pdf-5.pdf",
+          "bytes": 665717,
+          "sha256": "98fbace2da77410ebd3661b751ae6d44ff9ad15620cb2811ab20052d89d59967"
+        }
+      ]
+    },
+    {
+      "reference": "E5",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-prove-esame-2.zip",
+      "material_version": "March 2018 CELI 1",
+      "reading_scope": "All extracted PDFs: keys, reading/writing, listening booklet and oral material. MP3 present in archive, not listened through.",
+      "download_record_id": "celi-sample2",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-prove-esame-2.zip",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 31072957,
+        "sha256": "4990be6e0aa036cbe6779e243158bd6b028abbc5c76ddfc6422b8761d31d3fbe",
+        "members": [
+          {
+            "name": "celi-1-prove-esame-2/Chiavi CELI 1 marzo 2018.pdf",
+            "bytes": 107509
+          },
+          {
+            "name": "celi-1-prove-esame-2/Prova A + B (Comprensione Lettura + Produzione scritta).pdf",
+            "bytes": 2333027
+          },
+          {
+            "name": "celi-1-prove-esame-2/Prova C - file audio.mp3",
+            "bytes": 27778926
+          },
+          {
+            "name": "celi-1-prove-esame-2/Prova C (Comprensione Ascolto).pdf",
+            "bytes": 1863997
+          },
+          {
+            "name": "celi-1-prove-esame-2/Prova orale - Materiali.pdf",
+            "bytes": 335535
+          }
+        ],
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-sample2.zip",
+          "bytes": 31072957,
+          "sha256": "4990be6e0aa036cbe6779e243158bd6b028abbc5c76ddfc6422b8761d31d3fbe"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample2.txt",
+          "bytes": 13758,
+          "sha256": "bff73519d279b1607dd1cbf2d0cbcde230b11ead53377abefa32148047dc44dc"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample2-pdf-0.pdf",
+          "bytes": 107509,
+          "sha256": "738d47d6ad431fd42de1d01999e11cd62b336b1448d7d2fc64a7e4fe6492811b"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample2-pdf-1.pdf",
+          "bytes": 2333027,
+          "sha256": "0569a0b9b9ec6299a1fec3522f35e4d17966a13e236fce23b2764f8c8a46f5e1"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample2-pdf-3.pdf",
+          "bytes": 1863997,
+          "sha256": "3d2c345de41c41efaf596eeacdf239c7f2017f08623c8ff8590674b418d9d9df"
+        },
+        {
+          "path": ".tmp/a2-research/celi-sample2-pdf-4.pdf",
+          "bytes": 335535,
+          "sha256": "9f3f6c4abe1c280e93195f2447b3ed44571e4d20403beba934ced15a7d52f4af"
+        }
+      ]
+    },
+    {
+      "reference": "E6",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-conversione-punteggi.pdf",
+      "material_version": "Official currently linked conversion table; no edition date asserted",
+      "reading_scope": "One-page reading and listening score conversion table.",
+      "download_record_id": "celi-conversion",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-conversione-punteggi.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 378618,
+        "sha256": "40231d0d1d5a4bc3a723139e09a7a18c2ce6bf80bb165abde64b5f5e2bccdf0c",
+        "pages": 1,
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-conversion.pdf",
+          "bytes": 378618,
+          "sha256": "40231d0d1d5a4bc3a723139e09a7a18c2ce6bf80bb165abde64b5f5e2bccdf0c"
+        },
+        {
+          "path": ".tmp/a2-research/celi-conversion.txt",
+          "bytes": 861,
+          "sha256": "6eff73e7a17d291d04ba68192cbd7f50c56c5644593d6d8f61cd6845fa48e391"
+        }
+      ],
+      "pdf_pages": 1
+    },
+    {
+      "reference": "E7",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/competenze-punteggi-CELI-1-A2-scritto.pdf",
+      "material_version": "Official currently linked writing scale; no edition date asserted",
+      "reading_scope": "One-page scale: task fulfilment, organization, appropriacy and linguistic control.",
+      "download_record_id": "celi-writing-rubric",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/competenze-punteggi-CELI-1-A2-scritto.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 475450,
+        "sha256": "2ddfd5904443ea0977f0efe930daf3898f11881c6efb97797b903aa8671c891e",
+        "pages": 1,
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-writing-rubric.pdf",
+          "bytes": 475450,
+          "sha256": "2ddfd5904443ea0977f0efe930daf3898f11881c6efb97797b903aa8671c891e"
+        },
+        {
+          "path": ".tmp/a2-research/celi-writing-rubric.txt",
+          "bytes": 1117,
+          "sha256": "7a23d6903f8aff1f890658b2b0d39e634434d18c7d5b18bbe1645673d617106f"
+        }
+      ],
+      "pdf_pages": 1
+    },
+    {
+      "reference": "E8",
+      "report_url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/competenze-punteggi-orale-CELI-1.pdf",
+      "material_version": "Official currently linked oral scale; no edition date asserted",
+      "reading_scope": "One-page scale: interaction, intelligibility and linguistic control.",
+      "download_record_id": "celi-oral-rubric",
+      "retrieval": {
+        "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/competenze-punteggi-orale-CELI-1.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "bytes": 459309,
+        "sha256": "d74df680f08ebd0e198a29ce438245ab4dac53db5fe639cf670ccabace5e3047",
+        "pages": 1,
+        "method": "PowerShell Invoke-WebRequest with normal TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/celi-oral-rubric.pdf",
+          "bytes": 459309,
+          "sha256": "d74df680f08ebd0e198a29ce438245ab4dac53db5fe639cf670ccabace5e3047"
+        },
+        {
+          "path": ".tmp/a2-research/celi-oral-rubric.txt",
+          "bytes": 1478,
+          "sha256": "5fc1d793f6510cbbccf71d3af43656cf23be281e5af8eeb4f4fdfb57ea7568d5"
+        }
+      ],
+      "pdf_pages": 1
+    },
+    {
+      "reference": "L1",
+      "report_url": "https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf",
+      "material_version": "Karpicke & Roediger, Science 319 (2008), 966-968; DOI 10.1126/science.1152408",
+      "reading_scope": "Full research article read from author-hosted PDF (four PDF pages including cover). Foreign-language word-pair retrieval experiment, not a validation of Italian exam preparation.",
+      "download_record_id": "retrieval-fulltext",
+      "retrieval": {
+        "url": "https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf",
+        "final_url": "https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "application/pdf",
+        "bytes": 266429,
+        "sha256": "174c2c252035193311adf0578764c0de79fc22db5d30c61740c249ed26da0bf5",
+        "pages": 4,
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/retrieval-fulltext.pdf",
+          "bytes": 266429,
+          "sha256": "174c2c252035193311adf0578764c0de79fc22db5d30c61740c249ed26da0bf5"
+        },
+        {
+          "path": ".tmp/a2-research/retrieval-fulltext.txt",
+          "bytes": 21678,
+          "sha256": "ce9ee371602f17093b68e8190a34d89159f8bc0426019308ccc599d925d6f830"
+        }
+      ],
+      "pdf_pages": 4,
+      "doi": "10.1126/science.1152408",
+      "bibliographic_metadata": {
+        "title": [
+          "The Critical Importance of Retrieval for Learning"
+        ],
+        "author": [
+          {
+            "given": "Jeffrey D.",
+            "family": "Karpicke",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Psychological Sciences, Purdue University, West Lafayette, IN 47907, USA."
+              },
+              {
+                "name": "Department of Psychology, Washington University in St. Louis, St. Louis, MO 63130, USA."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "suffix": "III",
+            "given": "Henry L.",
+            "family": "Roediger",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Psychological Sciences, Purdue University, West Lafayette, IN 47907, USA."
+              },
+              {
+                "name": "Department of Psychology, Washington University in St. Louis, St. Louis, MO 63130, USA."
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Science"
+        ],
+        "volume": "319",
+        "issue": "5865",
+        "page": "966-968",
+        "published": {
+          "date-parts": [
+            [
+              2008,
+              2,
+              15
+            ]
+          ]
+        },
+        "abstract": "<jats:p>Learning is often considered complete when a student can produce the correct answer to a question. In our research, students in one condition learned foreign language vocabulary words in the standard paradigm of repeated study-test trials. In three other conditions, once a student had correctly produced the vocabulary item, it was repeatedly studied but dropped from further testing, repeatedly tested but dropped from further study, or dropped from both study and test. Repeated studying after learning had no effect on delayed recall, but repeated testing produced a large positive effect. In addition, students' predictions of their performance were uncorrelated with actual performance. The results demonstrate the critical role of retrieval practice in consolidating learning and show that even university students seem unaware of this fact.</jats:p>"
+      },
+      "supporting_metadata": [
+        {
+          "path": ".tmp/a2-research/crossref-retrieval.json",
+          "bytes": 6128,
+          "sha256": "aec4a0719fd68e140ea9d69aabe1bcc9309b24b838cd41e808708395bf2cb744"
+        },
+        {
+          "path": ".tmp/a2-research/s2-science.1152408.json",
+          "bytes": 408,
+          "sha256": "dfa9f123971082603730626e11075209ea9a6b8d2990c16ef9d884199d2cccf1"
+        }
+      ],
+      "supporting_metadata_urls": [
+        "https://api.crossref.org/works/10.1126/science.1152408",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.1152408?fields=title,year,authors,openAccessPdf,url"
+      ]
+    },
+    {
+      "reference": "L2",
+      "report_url": "https://doi.org/10.1111/lang.12479",
+      "material_version": "Kim & Webb, Language Learning 72(1) (2022), 269-319; DOI 10.1111/lang.12479",
+      "reading_scope": "Publisher-supplied abstract obtained through Crossref; metadata corroborated by Semantic Scholar. Full text not obtained; no full-text methods appraisal.",
+      "accessed": "2026-11-28",
+      "full_text_status": "not_obtained",
+      "local_evidence": [],
+      "doi": "10.1111/lang.12479",
+      "bibliographic_metadata": {
+        "title": [
+          "The Effects of Spaced Practice on Second Language Learning: A Meta‐Analysis"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-6056-7760",
+            "authenticated-orcid": false,
+            "given": "Su Kyung",
+            "family": "Kim",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "University of Western Ontario"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8297-4997",
+            "authenticated-orcid": false,
+            "given": "Stuart",
+            "family": "Webb",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Western Ontario"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Language Learning"
+        ],
+        "volume": "72",
+        "issue": "1",
+        "page": "269-319",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              2,
+              6
+            ]
+          ]
+        },
+        "abstract": "<jats:title>Abstract</jats:title><jats:p>This meta‐analysis investigates earlier studies of spaced practice in second language learning. We retrieved 98 effect sizes from 48 experiments (<jats:italic>N</jats:italic>= 3,411). We compared the effects of three aspects of spacing (spaced vs. massed, longer vs. shorter spacing, and equal vs. expanding spacing) on immediate and delayed posttests to calculate mean effect sizes. We also examined the extent to which nine empirically motivated variables moderated the effects of spaced practice. Results showed that (a) spacing had a medium‐to‐large effect on second language learning; (b) shorter spacing was as effective as longer spacing in immediate posttests but was less effective in delayed posttests than longer spacing; (c) equal and expanding spacing were statistically equivalent; and (d) variability in spacing effect size across studies was explained methodologically by the learning target, number of sessions, type of practice, activity type, feedback timing, and retention interval. The methodological and pedagogical significance of the findings are discussed.</jats:p>"
+      },
+      "supporting_metadata": [
+        {
+          "path": ".tmp/a2-research/crossref-spaced.json",
+          "bytes": 18170,
+          "sha256": "f7037a6ce2b88f679043475ee88bf7818a40e1e61a6c4cf90f1aded5d978dcef"
+        },
+        {
+          "path": ".tmp/a2-research/s2-lang.12479.json",
+          "bytes": 424,
+          "sha256": "278309bf9719d8966625fc59f31756d7be64deef4552d5375a7dd896c3b633e1"
+        }
+      ],
+      "supporting_metadata_urls": [
+        "https://api.crossref.org/works/10.1111/lang.12479",
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1111/lang.12479?fields=title,year,authors,openAccessPdf,url"
+      ]
+    },
+    {
+      "reference": "S1",
+      "report_url": "https://iicshanghai.esteri.it/it/lingua-e-cultura/certificazioni/",
+      "material_version": "Current Italian Cultural Institute Shanghai certification overview; accessed 2026-11-28",
+      "reading_scope": "A2 certificate mapping only. No exam seats, dates, registration deadlines or fees verified; its inconsistent A1 row excluded.",
+      "download_record_id": "iic-shanghai",
+      "retrieval": {
+        "url": "https://iicshanghai.esteri.it/it/lingua-e-cultura/certificazioni/",
+        "final_url": "https://iicshanghai.esteri.it/it/lingua-e-cultura/certificazioni/",
+        "accessed": "2026-11-28",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 57669,
+        "sha256": "9c7761223ef912bf57240e73b1426f2b8bdc939c10e4ac9de8b5046c7e19209d",
+        "method": "Python requests with TLS verification"
+      },
+      "local_evidence": [
+        {
+          "path": ".tmp/a2-research/iic-shanghai.html",
+          "bytes": 58335,
+          "sha256": "2b9cf87eb0c822423f1a1c6a3d0497a4f26bce86d40aee7e31a22aaf287bf90e"
+        },
+        {
+          "path": ".tmp/a2-research/iic-shanghai.txt",
+          "bytes": 3357,
+          "sha256": "b70d914637de89748b9aa6549e04307722e5938033ff0997c2022ba747d3976a"
+        }
+      ]
+    }
+  ],
+  "failed_retrieval_attempts": [
+    {
+      "id": "cefr-levels",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions",
+      "accessed": "2026-11-28",
+      "status": 403,
+      "final_url": "https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5753,
+      "sha256": "ec8e47e1d50e691a1a82220893b7ec50f306d1994376c038edb61b0792c75255",
+      "error": "403 Client Error: Forbidden for url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": false
+    },
+    {
+      "id": "celi-competence",
+      "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-competenze-richieste.pdf",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.unistrapg.it', port=443): Max retries exceeded with url: /sites/default/files/docs/certificazioni/celi-1-competenze-richieste.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": true
+    },
+    {
+      "id": "celi-structure",
+      "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-descrizione-prova.pdf",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.unistrapg.it', port=443): Max retries exceeded with url: /sites/default/files/docs/certificazioni/celi-1-descrizione-prova.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": true
+    },
+    {
+      "id": "celi-scores",
+      "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-valutazione.pdf",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.unistrapg.it', port=443): Max retries exceeded with url: /sites/default/files/docs/certificazioni/celi-1-valutazione.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": true
+    },
+    {
+      "id": "celi-conversion",
+      "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-1-conversione-punteggi.pdf",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.unistrapg.it', port=443): Max retries exceeded with url: /sites/default/files/docs/certificazioni/celi-1-conversione-punteggi.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": true
+    },
+    {
+      "id": "celi-oral-rubric",
+      "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/competenze-punteggi-orale-CELI-1.pdf",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.unistrapg.it', port=443): Max retries exceeded with url: /sites/default/files/docs/certificazioni/competenze-punteggi-orale-CELI-1.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": true
+    },
+    {
+      "id": "celi-writing-rubric",
+      "url": "https://www.unistrapg.it/sites/default/files/docs/certificazioni/competenze-punteggi-CELI-1-A2-scritto.pdf",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.unistrapg.it', port=443): Max retries exceeded with url: /sites/default/files/docs/certificazioni/competenze-punteggi-CELI-1-A2-scritto.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": true
+    },
+    {
+      "id": "bing-spaced",
+      "url": "https://www.bing.com/search?q=Kim+Webb+2022+effects+spaced+practice+second+language+learning+meta+analysis",
+      "accessed": "2026-11-28",
+      "error": "HTTPSConnectionPool(host='www.bing.com', port=443): Max retries exceeded with url: /search?q=Kim+Webb+2022+effects+spaced+practice+second+language+learning+meta+analysis (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1020)')))",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": false
+    },
+    {
+      "id": "spaced-doi",
+      "url": "https://doi.org/10.1111/lang.12479",
+      "accessed": "2026-11-28",
+      "status": 403,
+      "final_url": "https://onlinelibrary.wiley.com/doi/10.1111/lang.12479",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5618,
+      "sha256": "ebdd0fd7f6046cc73bd6592d92fc765d8d3d335ba81af0664db20621adb5dc34",
+      "error": "403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/lang.12479",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": false
+    },
+    {
+      "id": "retrieval-doi",
+      "url": "https://doi.org/10.1126/science.1152408",
+      "accessed": "2026-11-28",
+      "status": 403,
+      "final_url": "https://www.science.org/doi/10.1126/science.1152408",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5625,
+      "sha256": "bde6ce30847c5fdba80a0f05117e6fd3e9fceade6c6d1745f84c8fa49625c8b0",
+      "error": "403 Client Error: Forbidden for url: https://www.science.org/doi/10.1126/science.1152408",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": false
+    },
+    {
+      "id": "retrieval-author",
+      "url": "https://learninglab.psych.purdue.edu/downloads/2008_Karpicke_Roediger_Science.pdf",
+      "accessed": "2026-11-28",
+      "status": 404,
+      "final_url": "https://learninglab.psych.purdue.edu/downloads/2008_Karpicke_Roediger_Science.pdf",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 44422,
+      "sha256": "5bf4e6ae242a80af314ba0da822b5a8993f9316b9c9c804cbeaefaea0e998305",
+      "error": "404 Client Error: Not Found for url: https://learninglab.psych.purdue.edu/downloads/2008_Karpicke_Roediger_Science.pdf",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": false
+    },
+    {
+      "id": "spaced-publisher",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/lang.12479",
+      "accessed": "2026-11-28",
+      "status": 403,
+      "final_url": "https://onlinelibrary.wiley.com/doi/10.1111/lang.12479",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5618,
+      "sha256": "b20f5098528d9cc4ca893142cef94b789e01f247167344d61d530ee72966e0b0",
+      "error": "403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/lang.12479",
+      "used_as_content_evidence": false,
+      "later_successful_retrieval": false
+    }
+  ],
+  "excluded_discovery_results": [
+    {
+      "record_id": "bing-a2-shanghai",
+      "reason": "Returned results did not match the intended query; not used as evidence."
+    }
+  ]
+}
