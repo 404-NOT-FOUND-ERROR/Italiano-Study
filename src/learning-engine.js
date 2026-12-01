@@ -9,7 +9,7 @@ function a2PlayOffline(task) {
   if (!a2OfflineAudio[task.id]) return speak(task.text);
   a2StopOffline();
   return new Promise(resolve => {
-    const audio = new Audio(`data:audio/mpeg;base64,${a2OfflineAudio[task.id]}`);
+    const audio = new Audio(audioSource(a2OfflineAudio[task.id]));
     let settled = false;
     const finish = played => {
       if (settled) return;
@@ -236,7 +236,7 @@ function renderLearningHome() {
   const action = b => b.step !== undefined ? btn(b.done ? "回看" : "开始", "study-open", `data-id="${day.lessonId}" data-step="${b.step}"`) : btn(b.done ? "查看" : "开始", "go", `data-path="${b.path}"`);
   return heading("OGGI · 60 MINUTI", "每天练新知，也记牢旧知。", `${niceDate(dateKey())} · 每天60分钟，可分两次完成 · ${lesson.title}`,
     next.step !== undefined ? btn("继续今日学习", "study-open", `data-id="${day.lessonId}" data-step="${next.step}"`, true) : btn("继续今日学习", "go", `data-path="${next.path}"`, true)) +
-    learningLinks() +
+    learningLinks() + mobileResumeCard() +
     `<div class="a2-metrics"><div><small>今日训练</small><strong>${done} / 6</strong><small>按实际作答和说写记录完成</small></div><div><small>基础课程</small><strong>${progress} / 40</strong><small>每4课一次单元检查</small></div><div><small>到期练习</small><strong>${due}</strong><small>每天优先复习12题，剩余顺延</small></div><div><small>每日强化题库</small><strong>${intensiveCourse.reduce((n, p) => n + p.questions.length, 0)}题</strong><small>${vocabulary.length}个课程词句</small></div></div>` +
     `<section class="panel"><div class="section-heading"><div><span class="tag">UNITÀ ${lesson.ui + 1} · LEZIONE ${lesson.li + 1}</span><h2>今日60分钟计划</h2><p class="inline-note">${due > 12 ? "复习积压时先清理旧题，新课可分到明天完成。" : "先提取旧知识，再学新内容；练后反馈，隔天再用。"}</p></div><span class="tag">60 MIN</span></div><div class="study-day-list">${blocks.map((b, i) => `<div class="stage-row ${b.done ? "is-done" : b === next ? "is-next" : ""}"><span class="study-day-number">${b.done ? "✓" : String(i + 1).padStart(2, "0")}</span><div><strong>${b.title}</strong><p>${b.description}</p></div><span class="stage-time">${learningMinutes[i]} MIN</span>${action(b)}</div>`).join("")}</div></section>` +
     `${day.closed ? `<section class="study-recommend"><div><span class="tag">今日训练已完成</span><h2>${recommendation.kind === "unit" ? "下一步：单元检查" : recommendation.kind === "finished" ? "继续A2专项与官方样题" : `下一课：${lessonMap.get(recommendation.id).title}`}</h2><p>保留复习间隔，明天先做到期题。</p></div>${btn("进入下一步", "study-next", "", true)}</section>` : ""}` +
@@ -267,7 +267,7 @@ function renderIntensive() {
     `<section class="panel"><h2>本课词句</h2><div class="study-vocab">${pack.vocabulary.map(([it, zh]) => `<div><strong lang="it">${esc(it)}</strong><small>${esc(zh)}</small>${audioButton(it)}</div>`).join("")}</div><p class="inline-note">先读词句，提取题提交后会加入间隔复习。</p></section>` +
     `<section class="panel"><h2>语法应用与词句提取</h2>${attempt.ids.slice(0, 8).map((id, i) => learningQuestionHtml(learningQuestions.get(id), attempt.values[i], i, "practice", !!attempt.first)).join("")}</section>` +
     `<section class="panel"><h2>读短文，找依据</h2><blockquote class="study-example study-reading-text" lang="it">${esc(pack.reading)}</blockquote>${attempt.ids.slice(8, 11).map((id, i) => learningQuestionHtml(learningQuestions.get(id), attempt.values[i + 8], i + 8, "practice", !!attempt.first)).join("")}</section>` +
-    `<section class="panel"><h2>听懂一个细节</h2><div class="study-clip"><audio controls preload="none" aria-label="每日强化听力" data-learning-listen="true" src="data:audio/mpeg;base64,${studyAudio[day.lessonId].listen}"></audio></div>${learningQuestionHtml(pack.questions[11], attempt.values[11], 11, "practice", !!attempt.first, attempt.transcript)}<details class="study-fold" data-learning-transcript="true" ${attempt.transcript ? "open" : ""}><summary>查看听力原文</summary><p lang="it">${esc(item.listening.transcript)}</p><p>${esc(item.listening.translation)}</p></details><p class="inline-note">${attempt.transcript ? "本题按阅读辅助练习记录。" : "完整听一遍，再提交本题。"}</p></section>` +
+    `<section class="panel"><h2>听懂一个细节</h2><div class="study-clip"><audio controls preload="none" aria-label="每日强化听力" data-learning-listen="true" src="${audioSource(studyAudio[day.lessonId].listen)}" playsinline></audio></div>${learningQuestionHtml(pack.questions[11], attempt.values[11], 11, "practice", !!attempt.first, attempt.transcript)}<details class="study-fold" data-learning-transcript="true" ${attempt.transcript ? "open" : ""}><summary>查看听力原文</summary><p lang="it">${esc(item.listening.transcript)}</p><p>${esc(item.listening.translation)}</p></details><p class="inline-note">${attempt.transcript ? "本题按阅读辅助练习记录。" : "完整听一遍，再提交本题。"}</p></section>` +
     `<section class="panel"><p role="status">${learningAttemptSummary(attempt)}</p>${btn(attempt.first ? "保存订正" : "提交12题", "learning-submit", 'data-mode="practice"', true)}</section>` +
     `${day.tasks.length ? `<section class="panel"><h2>加一组A2听读</h2><p>从第3单元开始，每天轮换一组已学主题的听力或阅读。</p>${day.tasks.map(id => { const t = a2TaskMap.get(id); return btn(`${t.title} · ${t.questions.length}题`, "go", `data-path="training/${id}"`); }).join("")}</section>` : ""}`;
 }

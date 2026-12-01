@@ -1,0 +1,6 @@
+index.html text eol=lf
+assets/*.js text eol=lf
+assets/*.css text eol=lf
+assets/build-manifest.json text eol=lf
+assets/audio/*.mp3 binary
+assets/fonts/*.woff2 binary

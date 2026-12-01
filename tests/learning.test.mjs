@@ -2,12 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { JSDOM, VirtualConsole } from 'jsdom';
-const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-function app(t, saved = null) {
+const html = readFileSync(new URL('../.tmp/Italiano-Study.html', import.meta.url), 'utf8');
+function app(t, saved = null, setup = () => {}) {
   const errors = [], vc = new VirtualConsole();
   vc.on('jsdomError', error => errors.push(error));
   const dom = new JSDOM(html, {
-    url: 'https://example.test/Italiano-Study/', runScripts: 'dangerously', virtualConsole: vc,
+    url: 'https://example.test/Italiano-Study/', pretendToBeVisual: true, runScripts: 'dangerously', virtualConsole: vc,
     beforeParse(window) {
       let now = Date.parse('2026-12-01T10:00:00+08:00');
       const NativeDate = window.Date;
@@ -19,6 +19,7 @@ function app(t, saved = null) {
       window.speechSynthesis = { cancel() {}, getVoices: () => [{lang:'it-IT',name:'Italiano',voiceURI:'it-IT'}], addEventListener() {} };
       window.confirm = () => true;
       if (saved) window.localStorage.setItem('piano-piano-a2-v1', JSON.stringify(saved));
+      setup(window);
     },
   });
   t.after(() => dom.window.close());
@@ -27,6 +28,125 @@ function app(t, saved = null) {
   return { w, errors, run: code => w.eval(code), page: path => { w.location.hash = '#' + path; w.eval('render()'); return w.document.getElementById('main'); } };
 }
 const plain = object => JSON.parse(JSON.stringify(object));
+test('saving errors stay visible and retry preserves draft input', t => {
+  const a = app(t, null, w => {
+    const original = w.Storage.prototype.setItem;
+    w.allowStorage = () => { w.Storage.prototype.setItem = original; };
+    w.Storage.prototype.setItem = () => { throw new w.DOMException('full', 'QuotaExceededError'); };
+  });
+  assert.equal(a.w.document.getElementById('saveWarning').hidden, false);
+  assert.equal(a.w.document.getElementById('saveIndicator').dataset.status, 'error');
+  const field = a.page('production').querySelector('[data-learning-draft]');
+  field.value = 'Ciao mi chiamo Elena'; field.dispatchEvent(new a.w.Event('input', { bubbles: true }));
+  assert.equal(a.run('learningDay().production.text'), 'Ciao mi chiamo Elena');
+  a.w.allowStorage();
+  a.run('mobileHandleAction({dataset:{action:"progress-retry"}})');
+  assert.equal(a.w.document.getElementById('saveWarning').hidden, true);
+  const stored = JSON.parse(a.w.localStorage.getItem('piano-piano-a2-v1'));
+  assert.equal(Object.values(stored.learning.days)[0].production.text, 'Ciao mi chiamo Elena');
+});
+test('corrupt primary recovers a valid snapshot without silently overwriting the original', t => {
+  const initial = app(t), saved = plain(initial.run('state'));
+  saved.notes = 'saved snapshot';
+  const a = app(t, null, w => {
+    w.localStorage.setItem('piano-piano-a2-v1', '{broken');
+    w.localStorage.setItem('piano-piano-a2-v1:checkpoint', JSON.stringify(saved));
+  });
+  assert.equal(a.run('state.notes'), 'saved snapshot');
+  assert.equal(a.w.localStorage.getItem('piano-piano-a2-v1'), '{broken');
+  assert.match(a.w.document.getElementById('saveWarning').textContent, /快照恢复/);
+  a.run('mobileHandleAction({dataset:{action:"progress-accept-recovery"}})');
+  assert.equal(JSON.parse(a.w.localStorage.getItem('piano-piano-a2-v1')).notes, 'saved snapshot');
+  assert.equal(a.w.localStorage.getItem('piano-piano-a2-v1:unreadable'), '{broken');
+});
+test('unreadable state is protected from startup and background writes', t => {
+  const a = app(t, null, w => w.localStorage.setItem('piano-piano-a2-v1', '{broken'));
+  assert.equal(a.run('progressStorage.blocked'), 'unreadable');
+  a.run('state.notes="new data";save()');
+  a.w.dispatchEvent(new a.w.Event('pagehide'));
+  assert.equal(a.w.localStorage.getItem('piano-piano-a2-v1'), '{broken');
+  assert.equal(a.w.document.getElementById('saveWarning').hidden, false);
+});
+test('a stale tab never overwrites another tab and offers explicit recovery', t => {
+  const a = app(t), other = plain(a.run('state'));
+  other.notes = 'changed in other tab';
+  const raw = JSON.stringify(other);
+  a.w.localStorage.setItem('piano-piano-a2-v1', raw);
+  a.w.dispatchEvent(new a.w.StorageEvent('storage', { key: 'piano-piano-a2-v1', newValue: raw }));
+  a.run('state.notes="local unsaved input";save()');
+  assert.equal(a.w.localStorage.getItem('piano-piano-a2-v1'), raw);
+  assert.equal(a.run('state.notes'), 'local unsaved input');
+  assert.equal(a.w.document.getElementById('saveIndicator').dataset.status, 'conflict');
+  a.run('mobileHandleAction({dataset:{action:"progress-reload"}})');
+  assert.equal(a.run('state.notes'), 'changed in other tab');
+});
+test('resume stores route and position and appears on home after reopening', t => {
+  const a = app(t);
+  a.page('intensive');
+  a.run('progressStorage.route="intensive"');
+  Object.defineProperty(a.w, 'scrollY', { configurable: true, value: 1250 });
+  a.run('mobileRememberPosition()');
+  const session = a.w.localStorage.getItem('piano-piano-a2-v1:session');
+  assert.equal(JSON.parse(session).y, 1250);
+  const b = app(t, plain(a.run('state')), w => w.localStorage.setItem('piano-piano-a2-v1:session', session));
+  assert.match(b.w.document.getElementById('main').textContent, /继续上次学习/);
+  assert.match(b.w.document.getElementById('main').textContent, /每日强化/);
+  for (const route of ['home', 'records', 'route', 'practice', 'exam', 'grammar', 'output']) {
+    b.run(`progressStorage.route=${JSON.stringify(route)};mobileRememberPosition()`);
+    assert.equal(JSON.parse(b.w.localStorage.getItem('piano-piano-a2-v1:session')).path, 'intensive', route);
+  }
+});
+test('download keeps the blob URL alive for mobile Safari and imported JSON survives a fresh session', async t => {
+  const a = app(t);
+  let clicks = 0, revoked = false;
+  a.w.URL.createObjectURL = () => 'blob:backup';
+  a.w.URL.revokeObjectURL = () => { revoked = true; };
+  a.w.HTMLAnchorElement.prototype.click = () => { clicks++; };
+  a.run('exportData()');
+  assert.equal(clicks,1);
+  assert.equal(revoked,false, 'Object URL remains valid while Safari starts the download.');
+  const saved=plain(a.run('state'));
+  saved.notes='JSON imported on phone';
+  const file = new a.w.File([JSON.stringify(saved)],'learning.json',{type:'application/json'});
+  a.w.testBackupFile=file;
+  a.run('importData(window.testBackupFile)');
+  await new Promise(resolve=>a.w.setTimeout(resolve,40));
+  assert.equal(a.run('state.notes'),'JSON imported on phone');
+  const b=app(t, JSON.parse(a.w.localStorage.getItem('piano-piano-a2-v1')));
+  assert.equal(b.run('state.notes'),'JSON imported on phone');
+});
+test('pagehide flushes current progress and stops detached audio', t => {
+  const a = app(t);
+  a.run('state.notes="flushed on background"');
+  a.w.dispatchEvent(new a.w.Event('pagehide'));
+  assert.equal(JSON.parse(a.w.localStorage.getItem('piano-piano-a2-v1')).notes, 'flushed on background');
+  const raw = a.w.localStorage.getItem('piano-piano-a2-v1');
+  a.w.advanceDays(1);
+  a.w.dispatchEvent(new a.w.Event('pagehide'));
+  assert.equal(a.w.localStorage.getItem('piano-piano-a2-v1'), raw, 'An unchanged background tab does not write another revision.');
+});
+test('keyboard visibility responds to a reduced visual viewport without hiding navigation on ordinary focus', t => {
+  const a = app(t);
+  let height = 844;
+  Object.defineProperty(a.w, 'visualViewport', { configurable: true, value: { get height() { return height; } } });
+  a.w.matchMedia = () => ({ matches: true });
+  const field = a.page('production').querySelector('textarea');
+  field.focus(); a.run('progressStorage.viewportHeight=844;mobileViewportUpdate()');
+  assert.equal(a.w.document.body.classList.contains('keyboard-open'), false);
+  height = 440; a.run('mobileViewportUpdate()');
+  assert.equal(a.w.document.body.classList.contains('keyboard-open'), true);
+  field.blur(); a.run('mobileViewportUpdate()');
+  assert.equal(a.w.document.body.classList.contains('keyboard-open'), false);
+});
+test('study, review, output and mastery pages highlight the correct bottom navigation', t => {
+  const a = app(t);
+  for (const page of ['intensive','production','mixedreview','learningclose']) {
+    a.page(page);
+    assert.equal(a.w.document.querySelector('#topNav [aria-current="page"]').dataset.nav, 'home');
+  }
+  a.page('mastery');
+  assert.equal(a.w.document.querySelector('#topNav [aria-current="page"]').dataset.nav, 'skills');
+});
 test('standalone page boots with a six-block 60 minute plan and no external scripts', t => {
   const a = app(t);
   assert.match(a.w.document.getElementById('main').textContent, /今日60分钟计划/);
